@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title description">
+  <title id="title">Doubly-constrained normalization</title>
+  <desc id="description">Presynaptic normalization fixes each sender's outgoing weight budget. Postsynaptic normalization fixes each receiver's incoming weight budget. The two operations alternate across consecutive learning updates, with one operation per update, and their layer placement is evaluated separately.</desc>
+  <defs>
+    <marker id="blue-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#2869b1"/></marker>
+    <marker id="orange-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#c46a22"/></marker>
+    <marker id="gray-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#566577"/></marker>
+  </defs>
+  <rect width="640" height="440" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172536" text-anchor="middle">
+    <text x="320" y="35" font-size="27" font-weight="700">Doubly-constrained normalization</text>
+    <text x="164" y="83" font-size="23" font-weight="700" fill="#2869b1">P: pre / sender</text>
+    <text x="476" y="83" font-size="23" font-weight="700" fill="#a94e13">Q: post / receiver</text>
+    <g fill="none" stroke="#2869b1" stroke-width="5" marker-end="url(#blue-arrow)">
+      <path d="M104 177 L215 121"/><path d="M106 184 L213 184"/><path d="M104 191 L215 247"/>
+    </g>
+    <g fill="none" stroke="#c46a22" stroke-width="5" marker-end="url(#orange-arrow)">
+      <path d="M417 121 L527 177"/><path d="M419 184 L525 184"/><path d="M417 247 L527 191"/>
+    </g>
+    <circle cx="82" cy="184" r="25" fill="#dceafa" stroke="#2869b1" stroke-width="3"/>
+    <g fill="#edf0f4" stroke="#7a8796" stroke-width="2.5">
+      <circle cx="239" cy="108" r="22"/><circle cx="239" cy="184" r="22"/><circle cx="239" cy="260" r="22"/>
+      <circle cx="393" cy="108" r="22"/><circle cx="393" cy="184" r="22"/><circle cx="393" cy="260" r="22"/>
+    </g>
+    <circle cx="552" cy="184" r="25" fill="#fce7d5" stroke="#c46a22" stroke-width="3"/>
+    <text x="164" y="307" font-size="21">Fixed outgoing budget</text>
+    <text x="476" y="307" font-size="21">Fixed incoming budget</text>
+    <g font-size="25" font-weight="700">
+      <rect x="124" y="331" width="64" height="47" rx="7" fill="#dceafa" stroke="#2869b1" stroke-width="2"/><text x="156" y="363">P</text>
+      <rect x="233" y="331" width="64" height="47" rx="7" fill="#fce7d5" stroke="#c46a22" stroke-width="2"/><text x="265" y="363">Q</text>
+      <rect x="342" y="331" width="64" height="47" rx="7" fill="#dceafa" stroke="#2869b1" stroke-width="2"/><text x="374" y="363">P</text>
+      <rect x="451" y="331" width="64" height="47" rx="7" fill="#fce7d5" stroke="#c46a22" stroke-width="2"/><text x="483" y="363">Q</text>
+    </g>
+    <g fill="none" stroke="#566577" stroke-width="2.5" marker-end="url(#gray-arrow)"><path d="M196 354 H222"/><path d="M305 354 H331"/><path d="M414 354 H440"/></g>
+    <text x="320" y="412" font-size="21">Consecutive updates: one operation per update</text>
+  </g>
+</svg>

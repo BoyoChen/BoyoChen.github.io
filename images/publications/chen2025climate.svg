@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title description">
+  <title id="title">Deep learning datasets for tropical cyclone climate analysis</title>
+  <desc id="description">Satellite images are processed by a deep learning structure analysis model to reconstruct radial surface wind profiles. The reconstructed global tropical cyclone dataset covers 1981 to 2020 and supports analysis of intensity, structure, and integrated kinetic energy extremes. This is a conceptual method overview, not a plot of measured data.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#3976ae"/></marker></defs>
+  <rect width="640" height="440" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172536" text-anchor="middle">
+    <text x="320" y="37" font-size="27" font-weight="700">Deep learning for TC climate analysis</text>
+    <rect x="24" y="80" width="166" height="139" rx="12" fill="#e8f1fb" stroke="#3976ae" stroke-width="2.5"/>
+    <text x="107" y="115" font-size="23" font-weight="700">Satellite</text><text x="107" y="144" font-size="23" font-weight="700">imagery</text>
+    <g fill="none" stroke="#3976ae" stroke-width="2.4"><rect x="69" y="163" width="42" height="29" rx="3"/><path d="M114 164 h25 v25 h-25 M62 164 H43 v25 h19 M91 192 v11"/></g>
+    <rect x="238" y="80" width="164" height="139" rx="12" fill="#e4f0eb" stroke="#49836c" stroke-width="2.5"/>
+    <text x="320" y="119" font-size="26" font-weight="700">DSAT</text><text x="320" y="153" font-size="20">Structure</text><text x="320" y="179" font-size="20">analysis model</text>
+    <rect x="450" y="80" width="166" height="139" rx="12" fill="#fff2df" stroke="#c49248" stroke-width="2.5"/>
+    <text x="533" y="112" font-size="23" font-weight="700">Wind profiles</text>
+    <g fill="none" stroke="#566577" stroke-width="1.8"><path d="M476 190 H591 M477 190 V132"/></g>
+    <path d="M482 180 C495 171 496 133 511 138 S537 166 551 175 S576 184 590 185" fill="none" stroke="#c46a22" stroke-width="4"/>
+    <g fill="none" stroke="#3976ae" stroke-width="3" marker-end="url(#arrow)"><path d="M197 149 H230"/><path d="M409 149 H442"/><path d="M533 227 V250 H320 V267"/></g>
+    <rect x="64" y="277" width="512" height="74" rx="12" fill="#e8f1fb" stroke="#3976ae" stroke-width="2.5"/>
+    <text x="320" y="308" font-size="23" font-weight="700">Global tropical cyclone reconstruction</text><text x="320" y="337" font-size="22">1981-2020</text>
+    <text x="320" y="396" font-size="23" font-weight="700">Intensity  /  Structure  /  Kinetic energy</text>
+    <text x="320" y="424" font-size="20">Climate trends and extremes</text>
+  </g>
+</svg>
