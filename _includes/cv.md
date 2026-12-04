@@ -1,4 +1,14 @@
-Boyo is a Ph.D. student in University of Tokyo working with [Naoto Yokoya](https://naotoyokoya.com). He broadly studies foundational topics in machine learning. His previous researches mainly focus on building up a reliable system for disaster management using computer vision techniques. He received his BS and MS in Computer Science from [National Taiwan University](https://www.csie.ntu.edu.tw/main.php) in 2016 and 2018, respectively, advised by [Hsuan-Tien Lin](https://www.csie.ntu.edu.tw/~htlin/). Before leaving for ph.D., in 2019, he worked at [Appier](https://www.appier.com/) for about one year to acquire experiences in the industry, where he developed a data-intensive API server, handling large-scale data with graphQL.
+I am a Ph.D. student in Complexity Science and Engineering at The University of Tokyo, advised by [Naoto Yokoya](https://naotoyokoya.com). I expect to graduate in March 2027.
+
+### Current Research Interests
+
+My current research focuses on **spiking neural networks and neuromorphic computing**, especially local learning, temporal coding, synaptic normalization, and consolidation. I study how spike-timing-dependent plasticity (STDP) and homeostatic mechanisms can support reliable decisions directly from spike timing, and how continued plasticity affects learned representations.
+
+### Earlier Research
+
+My earlier research applied **computer vision and deep learning to weather forecasting and disaster management**. I worked on tropical cyclone intensity and wind-structure estimation from satellite imagery, as well as precipitation nowcasting using radar and rainfall data. This work combined meteorological knowledge with convolutional and generative models and produced open research datasets.
+
+I received my B.S. and M.S. degrees in Computer Science and Information Engineering from [National Taiwan University](https://www.csie.ntu.edu.tw/main.php) in 2016 and 2018, respectively, advised by [Hsuan-Tien Lin](https://www.csie.ntu.edu.tw/~htlin/). Before beginning my doctoral studies, I worked as a backend engineer at [Appier](https://www.appier.com/) in 2019, developing data-intensive GraphQL APIs.
 
 
 ## <i class="fa fa-chevron-right"></i> Education
@@ -217,25 +227,10 @@ Boyo is a Ph.D. student in University of Tokyo working with [Naoto Yokoya](https
 
 <table class="table table-hover">
   <tr>
-    <td class='col-md-3'>I married my wife on July 27, 2018.</td>
-    <td class='col-md-1'>
-      <a href="/images/wedding_large.png">
-        <img src="images/wedding.png"/>
-      </a>
-    </td>
+    <td class="col-md-3">Married</td>
   </tr>
   <tr>
-    <td class='col-md-3'>My daughter was born on December 6, 2020.</td>
-    <td class='col-md-1'>
-      <a href="/images/kuri_large.png">
-        <img src="images/kuri.png"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td class='col-md-3'>We have two cats, <a href="https://www.instagram.com/chichibolo_ig/">ChiChi and Bolo</a>.</td>
-    <td class='col-md-1'>
-      <img src="images/chichi&bolo.png"/>  
-    </td>
+    <td class="col-md-3">Two children, 6y / 2y</td>
   </tr>
 </table>
+
