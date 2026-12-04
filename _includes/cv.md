@@ -90,8 +90,8 @@ I received my B.S. and M.S. degrees in Computer Science and Information Engineer
 
   <tr>
     <td class="col-md-3" style="vertical-align: middle;">
-      <a href="/images/publications/chen2027doubly.svg" target="_blank" rel="noopener" title="Open full-size schematic">
-        <img src="/images/publications/chen2027doubly.svg" alt="Presynaptic and postsynaptic weight constraints alternate across consecutive learning updates, with one operation per update." loading="lazy" style="width: 100%; height: auto;"/>
+      <a href="/images/publications/chen2027doubly.png" target="_blank" rel="noopener" title="Open full-size schematic">
+        <img src="/images/publications/chen2027doubly.png" alt="Figure 1 from the Doubly-Constrained Normalization paper, illustrating the directions of synaptic weight regulation." loading="lazy" style="width: 100%; height: auto;"/>
       </a>
     </td>
     <td>
@@ -133,8 +133,8 @@ I received my B.S. and M.S. degrees in Computer Science and Information Engineer
 <table class="table table-hover">
   <tr>
     <td class="col-md-3" style="vertical-align: middle;">
-      <a href="/images/publications/chen2025climate.svg" target="_blank" rel="noopener" title="Open full-size schematic">
-        <img src="/images/publications/chen2025climate.svg" alt="Satellite imagery and the DSAT model reconstruct radial wind profiles and a 1981-2020 global tropical cyclone dataset for climate analysis." loading="lazy" style="width: 100%; height: auto;"/>
+      <a href="/images/publications/chen2025climate.jpg" target="_blank" rel="noopener" title="Open full-size schematic">
+        <img src="/images/publications/chen2025climate.jpg" alt="Figure 5 from the 2025 journal article: the hybrid GAN-CNN DSAT model estimates tropical cyclone wind profiles from satellite imagery." loading="lazy" style="width: 100%; height: auto;"/>
       </a>
     </td>
     <td>
@@ -308,7 +308,7 @@ I received my B.S. and M.S. degrees in Computer Science and Information Engineer
 
 <table class="table table-hover">
   <tr>
-    <td class="col-md-3" style="vertical-align: middle;">Married</td>
+    <td class="col-md-3" style="vertical-align: middle;">Married on July 27, 2018</td>
     <td>
       <a href="/images/wedding_large.png" target="_blank" rel="noopener">
         <img src="/images/wedding.png" alt="Wedding photo" loading="lazy" style="width: 160px; max-width: 100%; height: auto;"/>
@@ -324,4 +324,5 @@ I received my B.S. and M.S. degrees in Computer Science and Information Engineer
     </td>
   </tr>
 </table>
+
 
